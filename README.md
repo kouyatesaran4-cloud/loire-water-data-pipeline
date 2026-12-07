@@ -34,7 +34,7 @@ Orchestration : Databricks Workflow (exécution quotidienne)
 - **Période de référence 1991-2020** pour calculer les seuils, afin de comparer les stations
   sur la même période. Les données plus anciennes (Blois remonte à 1900) restent disponibles.
 - **Stations retenues** après vérification de la couverture : deux stations initialement
-  envisagées ont été écartées (série arrêtée en 2011 pour l'une: L870001010, 338 jours de données pour l'autre : M530001020).
+  envisagées ont été écartées (série arrêtée en 2011 pour l'une: L870001010, 338 jours de données pour l'autre : K664090010).
 - **Limite connue :** la Vienne à Chinon n'a des données que depuis 2009, son seuil repose
   donc sur une période de référence plus courte.
 - **Contexte :** en été, le débit de la Loire est en partie soutenu par des barrages
